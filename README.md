@@ -1,15 +1,16 @@
-# Astroid Document
+# Moon Framework Documentation
 
-Welcome to the official documentation repository for **Moon Framework** — a powerful, flexible, and modern Joomla template framework developed by [TemPlaza](https://www.templaza.com).
+Welcome to the official documentation repository for **Moon Framework** — a powerful, flexible and modern framework for Moodle themes developed by [TemPlaza](https://www.templaza.com).
 
-This site is built with [Docusaurus](https://docusaurus.io/) and is intended to help developers, designers, and users quickly get started with Astroid, explore its features, and find solutions through clear and well-structured guides.
+This site is built with [Docusaurus](https://docusaurus.io/) and is intended to help developers, designers, and users quickly get started with Moon, explore its features, and find solutions through clear and well-structured guides.
 
 🌐 **Live Documentation**: [https://docs.moonframe.work](https://docs.moonframe.work)
 
 ## ✨ Features
 
-- 📘 Step-by-step documentation for using and customizing Astroid
-- 🧩 Guide to layout, typography, modules, and theme customization
+- 📘 Step-by-step documentation for using and customizing Moon
+- 🧩 Guide to layouts, typography, widgets, and theme customization
+- 🎨 Moon Kit guide for theme developers (design tokens, shared styles, renderers)
 - 🛠️ Developer tips and integration instructions
 - 🚀 Built with Docusaurus and deployed via GitHub Pages
 
