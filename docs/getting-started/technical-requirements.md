@@ -4,9 +4,9 @@ sidebar_position: 2
 
 # Technical Requirement
 ## Requirements:
-- Moodle: 4.x, 5.x
-- PHP: 8.2+
-- Mysql: 8.0+ or Maria DB 10.11+
+- Moodle: 4.3 or later, 5.x
+- PHP: 8.1 – 8.3 (Moodle 5.x needs PHP 8.2 or later)
+- Database: one supported by your Moodle version (MySQL 8.0+, MariaDB 10.11+ or PostgreSQL)
 
 ## PHP Specifications:
 - max_execution_time = 300

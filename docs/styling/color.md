@@ -62,7 +62,7 @@ Background, link colors, and mobile icon colors when the sticky header is visibl
 
 ### 📱 Mobile Menu Colors
 
-Astroid supports 2 types of mobile menus:
+Moon supports 2 types of mobile menus:
 * Off-canvas menu (slides from the side).
 * Mobile menu (simple dropdown style).
 

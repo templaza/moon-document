@@ -4,7 +4,7 @@ sidebar_position: 1
 
 # Typography
 
-The Typography feature in Moon Framework allows you to easily customize fonts and text styles across your entire Joomla! website. With this tool, you can apply System Fonts, Google Fonts, Local font, adjust font sizes, line heights, weights, and more — all without writing custom CSS.
+The Typography feature in Moon Framework allows you to easily customize fonts and text styles across your entire Moodle site. With this tool, you can apply System Fonts, Google Fonts, Local font, adjust font sizes, line heights, weights, and more — all without writing custom CSS.
 
 ## Accessing the Typography Settings
 

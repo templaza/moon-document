@@ -1,0 +1,8 @@
+{
+  "label": "Moon Kit (Theme Developers)",
+  "position": 12,
+  "link": {
+    "type": "generated-index",
+    "description": "The Moon Kit is the shared layer of Moon Framework for Moon based themes: design tokens, shared styles, renderers, page features, motion and ready-made widgets. A theme only declares its brand."
+  }
+}

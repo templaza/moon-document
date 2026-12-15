@@ -4,7 +4,7 @@ sidebar_position: 3
 
 # Sub Layouts
 
-The Sub Layouts feature in the Moon Framework allows you to create reusable layout components that can be easily integrated into different sections of your Joomla website. This feature enhances modularity and consistency across your site.
+The Sub Layouts feature in the Moon Framework allows you to create reusable layout components that can be easily integrated into different sections of your Moodle site. This feature enhances modularity and consistency across your site.
 
 ## Origin of the idea
 
