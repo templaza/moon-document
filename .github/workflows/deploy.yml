@@ -1,4 +1,4 @@
-name: Deploy Astroid Docs to GitHub Pages
+name: Deploy Moon Docs to GitHub Pages
 
 on:
   push:

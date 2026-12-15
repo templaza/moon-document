@@ -32,7 +32,7 @@ Click on the Add Item button to add a new button
 
 ### Link
 - The URL the button will point to.
-- You can use any internal or external link (e.g., `https://astroidframe.work/`).
+- You can use any internal or external link (e.g., `https://moonframe.work/`).
 
 ### Link Target
 - Choose how the link opens:

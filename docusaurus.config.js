@@ -11,7 +11,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'Moon Framework',
-  tagline: 'Powerful framework for designers and developers to create responsive, fast & robust Joomla based websites and templates.',
+  tagline: 'Powerful framework for designers and developers to create responsive, fast & robust Moodle based websites and themes.',
   favicon: 'img/favicon.png',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
@@ -121,7 +121,7 @@ const config = {
             items: [
               {
                 html: `
-                <p>Powerful framework for designers and developers to create responsive, fast & robust Joomla based websites and templates.</p>
+                <p>Powerful framework for designers and developers to create responsive, fast & robust Moodle based websites and themes.</p>
               `,
               },
             ],
