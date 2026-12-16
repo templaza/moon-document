@@ -8,13 +8,13 @@ The **List Widget** in Moon Framework helps you create styled lists with icons, 
 
 ## 1. How to add the List Widget
 
-To add a Heading Widget to your layout:
+To add a List Widget to your layout:
 
 1. Open the **Moon Layout Builder**.
 2. Open an existing layout or create a new one.
-3. Select the **Section**, **Row**, and **Column** where you want to place the text.
+3. Select the **Section**, **Row**, and **Column** where you want to place the list widget.
 4. Click **Add Element**.
-5. Select **Text**.
+5. Select **List** (in the **Utility** widgets).
 6. Open the List Widget settings.
 7. Configure the content and design options.
 8. Click **Save changes**.
@@ -34,7 +34,10 @@ You can add multiple list items, each with the following:
 - **Icon Type**:
     - `Font Awesome`: Choose an icon from Font Awesome library.
     - `Custom`: Provide your own CSS class for a custom icon.
-- **Fa_Icon**: Select an icon or enter a custom class depending on the type.
+- **Icon**: Select a Font Awesome icon, or enter your own CSS class when the type is `Custom`.
+- **Color** / **Background Color**: The icon colors of this item only.
+
+Above the items, you can also add a **Heading** for the whole list. When it is set, you can change its **Font Style** and **Margin**.
 
 ## 3. Misc Options
 
@@ -49,30 +52,25 @@ Set the overall style of the list using the **List Style** dropdown:
 - `List Group`: Bootstrap styled group.
 - `List Group Flush`: Removes padding.
 - `List Group Numbered`: Numbered group list.
+- `Custom`: Icon and text side by side. Use **Vertical Alignment** (Top, Middle or Bottom) to align the icon with the text.
 
-> 💡 If you choose **Description List**, you can also adjust the **Title Width** using a column range (1-12 columns).
+> 💡 If you choose **Description List**, you can also adjust the **Title Width** using a column range (1-12 columns, default 3).
 
 ## 4. Title Options
 
 ![list-widget-title-options.png](img/list-widget-title-options.png)
 
-- **HTML Element**: Choose the tag for item titles (`h1` to `h6`, or `div`).
+- **Title HTML Element**: Choose the tag for item titles (`h1` to `h6`, or `div`). The default is `h6`.
 - **Title Font Style**: Adjust the typography for titles.
-- **Title Heading Margin**: Customize spacing around the title.
+- **Margin**: Customize spacing around the title.
 
 ## 5. Icon Options
 
 ![list-widget-icon-options.png](img/list-widget-icon-options.png)
 
-### Color CustomizationIcon 
-- **Color**: Set the icon color for both Light and Dark site modes.   
+### Color Customization
+- **Icon Color**: Set the icon color for both Light and Dark site modes.   
 - **Background Color**: Choose the container fill color behind the icon for Light and Dark site modes.
-
-### Size & Container Dimensions
-
-- **Icon Size**: Use the numerical input field or slider to set the icon glyph scale (e.g., 30px). Choose unit measurement (px, %, em).   
-- **Width**: Adjust the total width of the icon background container.   
-- **Height**: Adjust the total height of the icon background container.
 
 ### Size & Container Dimensions
 
@@ -87,7 +85,7 @@ Set the overall style of the list using the **List Style** dropdown:
 
 ### Border & Corner Radius
 
-- **Border Style**: Select an outline frame style for the icon box (e.g., None, Solid, Dotted).   
+- **Border**: Select an outline frame style for the icon box (e.g., None, Solid, Dotted).   
 - **Radius**: Customize corner rounding for the container box for Top, Right, Bottom, and Left corners.   
 - **Controls**: For Margin, Padding, and Radius, select your preferred unit (px, %, em) and use the Lock Icon to set all sides uniformly or individually.
 
@@ -101,8 +99,8 @@ Set the overall style of the list using the **List Style** dropdown:
 
 ![list-widget-spacing-options.png](img/list-widget-spacing-options.png)
 
-- **Item Margin**: Set the spacing between list items.
-- **Item Padding**: Set internal spacing within each item.
+- **Margin**: Set the spacing between list items.
+- **Padding**: Set internal spacing within each item.
 
 
 

@@ -4,26 +4,33 @@ sidebar_position: 6
 
 # Color Mode
 
-Go the Appearance > Theme > Theme settings > Basic > Color Mode > Choose a color mode option. There are 3 main color options available: 
-- Light
-- Light/Dark
-- Dark
+Moon Framework supports a light and a dark color mode. You choose which modes your site uses, and visitors can switch between them.
+
+Go to **Site administration → Appearance → Themes**, open the settings of your Moon theme, then **Basic → Color Mode**.
 
 ![moon-color-mode.png](img/moon-color-mode.png)
 
-## Light or Dark Color Mode
+## Color Mode
 
-- Transform offset: Set the transform offset for the theme.
+Choose one of the three options:
 
-## Light and Dark Color Mode
+* **Light**: the site always uses the light mode.
+* **Light / Dark** (default): the site has both modes. Visitors can switch with the color mode switch in the header.
+* **Dark**: the site always uses the dark mode.
 
-If you choose mixed light/dark mode, you can enable the Color Mode Transform
+## Light / Dark options
 
-- Enable Color Mode Transform: if you enable this option, you can choose a Transform Type (Color transform is a feature that allows you to change the color from light to dark or vice versa). If it's not enabled, you can choose the Color Mode Default below. 
-- Color Mode Default: Select the default color mode for the theme.
-- Transform offset: Set the transform offset for the theme.
+When you choose **Light / Dark**, you have these options:
 
-## Adjust the color modes
+* **Enable Color Mode Transform**: when on, the site changes color mode by itself while the visitor scrolls, instead of showing the switch. Then choose:
+  * **Transform Type**: **Light to Dark** starts in light mode and turns dark, **Dark to Light** does the opposite.
+  * **Transform Offset**: how far the visitor must scroll before the mode changes, as a percentage of the page height (1 to 100, default 50). Scrolling back up changes the mode back.
+* **Color Mode Default**: shown when the transform is off. The mode used on the first visit: **Auto** (dark from 6 PM to 6 AM on the visitor's clock, light the rest of the day), **Light** or **Dark**. When a visitor uses the switch, the site remembers their choice for 3 days.
 
-After enabling the color mode, you should go to the Color section and set up the color for the body, header, main menu, sticky menu, off-canvas menu, drop-down menu, mobile menu, and footer in both light and dark modes.
-If you do not adjust the color between light and dark modes, you will not see changes when changing the color mode in the front end.
+## Adjust the colors of each mode
+
+After enabling the color mode, go to the **Colors** section and set the colors for the body, header, sticky header, main menu, dropdown menu, course index, block drawer and mobile menu in both light and dark modes. See [Color](../styling/color.md).
+
+If you do not set different colors for the two modes, you will not see much change when the color mode changes on the site.
+
+You can also set a dark mode logo, see [Logo Options](../header/logo-options.md).

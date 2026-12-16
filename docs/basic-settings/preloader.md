@@ -4,23 +4,42 @@ sidebar_position: 3
 
 # Preloader
 
+A preloader covers the page with an animation, an icon or an image while the page loads, then fades out.
+
+You find the options in **Site administration → Appearance → Themes**, in the settings of your Moon theme, under **Basic → Preloader**.
+
 ![moon-preloader.png](img/moon-preloader.png)
 
-**Type**: You have 3 preloader options to choose from: Animation, Image, or Fontawesome. 
-You can select either an image or any animation from the animations library or can even choose from FontAwesome’s animation library as a preloader type. 
-The image option lets you display either your logo or any other image (gif animations and such), while the page is being loaded.
+## Enable Preloader
 
-## Image Preloader
-When you select the Image as the preloader type, it gives you options to customize the display of the image as per your need:
+Turn the preloader on or off. It is on by default.
 
-1. Background Repeat: You can select the appropriate value from the dropdown for Background Repeat.
-2. Select a Background Size: You can select the appropriate value from the dropdown for Background Size.
-3. Select a Background Position: You can select the appropriate value from the dropdown for Background Position.
+## Type
 
-## Animation Preloader
-When you select Animation as preloader type then you have the following options to customize it:
+Choose what the preloader shows:
 
-* **Preloader Animation**: Choose the animation of the preloader from the given list.
-* **Preloader Color**: Set the color of the preloader icon.
-* **Preloader Background Color**: Select the background color of the preloader icon which is displayed as the site loads.
-* **Preloader size**: Set the size of the preloader in pixels by sliding over the indicator.
+* **Animation** (default): a CSS loading animation from the built-in library.
+* **Image**: an image, for example your logo or an animated GIF.
+* **Font Awesome**: a spinning Font Awesome icon.
+
+## Animation preloader
+
+* **Preloader Animation**: choose the animation from the library. The default is **circle**.
+* **Preloader Color**: the color of the animation.
+* **Preloader Background Color**: the color that covers the page while it loads.
+
+## Image preloader
+
+* **Image**: choose the image to show. It is centered on the page.
+* **Preloader Background Color**: the color that covers the page while it loads.
+
+## Font Awesome preloader
+
+* **Preloader Animation**: choose the icon. The default is a spinning sun (`fas fa-sun fa-spin`).
+* **Preloader Color**: the color of the icon.
+* **Preloader Background Color**: the color that covers the page while it loads.
+* **Preloader Size**: the size of the icon, from 20 to 500 px. The default is 40 px.
+
+:::tip
+Keep the preloader light. A large image makes visitors wait before they see your content.
+:::

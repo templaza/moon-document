@@ -4,27 +4,44 @@ sidebar_position: 1
 
 # Typography
 
-The Typography feature in Moon Framework allows you to easily customize fonts and text styles across your entire Moodle site. With this tool, you can apply System Fonts, Google Fonts, Local font, adjust font sizes, line heights, weights, and more — all without writing custom CSS.
+The Typography settings of Moon Framework let you change the fonts and text styles of your whole Moodle site: the body text, the menus, the headings and any part of the page you choose with a CSS selector. You can use system fonts, Google Fonts or font files of your theme, without writing CSS.
 
 ## Accessing the Typography Settings
 
-  - Log in to your Site Administrator Panel.
-  - Navigate to Appearance > Themes 
-  - Edit the Moon theme's settings > Typography
+1. Log in as a site administrator.
+2. Go to **Site administration → Appearance → Themes**.
+3. Open the settings of your Moon theme, then **Typography**.
+
+## Typography groups
+
+Each group has a **Typography Properties** switch. Leave it on **Default** to keep the theme's styles, or choose **Custom** to show the typography controls.
+
+| Group | What it changes |
+| --- | --- |
+| **Body Typography** | All body text. The other groups inherit from it. |
+| **Menu Typography** | The items of the main (primary) menu. |
+| **Submenu Typography** | The items of dropdown menus and of the submenus of the mobile menu. |
+| **Second Menu Typography** | The tabs of the secondary navigation (for example the tabs of a course). |
+| **H1 Typography** … **H6 Typography** | Headings of each level. |
+| **Custom Typography** | Any element you choose: enter one or more **CSS Selectors** (for example `.course-title, .card-title`), then set the typography. |
+
+The logo text and tag line have their own typography options in [Logo Options](../header/logo-options.md).
 
 ## Typography Options
 
 ![moon-body-typo.png](img/moon-body-typo.png)
 
-- **Font Family**: Choose from System Fonts, Google Fonts, or Local Fonts.
-  - **System Fonts**: Select from a list of common system fonts.
-  - **Google Fonts**: Browse and select from the extensive Google Fonts library.
-  - **Local Font**: Upload and use your own custom font files.
-- **Alt Font Family**: Set an alternative font family that will be used if the primary font is unavailable.
-- **Font Size**: Set the base font size for your website. This will be applied to all text elements unless overridden by specific styles.
-- **Line Height**: Adjust the line height for better readability. This setting affects the vertical spacing between lines of text.
-- **Font Weight**: Choose the font weight (e.g., 100, 200,... 900) to control the thickness of the text.
-- **Text Transform**: Apply text transformations such as uppercase, lowercase, or capitalize to your text.
-- **Letter Spacing**: Adjust the spacing between characters in your text for better legibility.
-- **Font Color**: Set the default color for your text. You can choose from a color picker or enter a hex code.
-- **Font Style**: Choose between bold, italic, or underline styles for your text.
+- **Font Family**: choose the source with the **System**, **Google** or **Local** buttons, then search for the font.
+  - **System**: common fonts that are installed on most computers (Arial, Georgia, Verdana…).
+  - **Google**: the Google Fonts library. The site loads the font from Google Fonts on the pages that use it.
+  - **Local**: fonts shipped with your theme. Put `.ttf`, `.otf` or `.woff` files in the `fonts` folder of the theme (`theme/<your_theme>/fonts/`); the **Local** button appears when the folder has fonts.
+- **Alt Font Family**: a system font used while the main font loads, or if it is not available.
+- **Font Weight**: from 100 (thin) to 900 (black).
+- **Font Size**, **Letter Spacing** and **Line Height**: set a value and a unit for each device size with the device switch, so text can be smaller on phones.
+- **Text Transform**: Inherit, Uppercase, Lowercase or Capitalize.
+
+A preview of the selected font is shown above the controls. If you prefer that the settings page does not load Google Fonts for this preview, turn on **Hide Preview Font** in **Site administration → Plugins → Local plugins → Moon Framework**.
+
+:::tip
+Text colors are set in [Color](./color.md), not in Typography.
+:::

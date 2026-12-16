@@ -12,9 +12,9 @@ To add icon widget to your layout:
 
 1. Open the **Moon Layout Builder**.
 2. Open an existing layout or create a new one.
-3. Select the **Section**, **Row**, and **Column** where you want to place the text.
+3. Select the **Section**, **Row**, and **Column** where you want to place the icons widget.
 4. Click **Add Element**.
-5. Select **Text**.
+5. Select **Icons** (in the **Utility** widgets).
 6. Open the Heading Widget settings.
 7. Configure the content and design options.
 8. Click **Save changes**.
@@ -34,10 +34,13 @@ To add icon widget to your layout:
 - **Link URL**  
   Add a URL to make the icon clickable. Example: `https://facebook.com`.
 
+- **Link Target**  
+  How the link opens: Default, New Window, Parent Frame or Full body of the window.
+
 - **Color**:  Pick the default icon color.
 - **Color Hover**: Choose a different color for when the icon is hovered.
 - **Background Color**: Choose a background color of icons.
-_ **Background Hover Color**: Choose background color of the icon when hovering the icon.
+- **Background Hover Color**: Choose background color of the icon when hovering the icon.
 
 You can add **multiple icons** in a list format using the subform under this section.
 

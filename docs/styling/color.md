@@ -39,51 +39,49 @@ Colors are grouped by different parts of your website. Here’s what each group 
 ⸻
 
 ### 📌 Sticky Header Colors (Header Stays at Top on Scroll)
-Background, link colors, and mobile icon colors when the sticky header is visible.
-
+* **Background Color** of the sticky header.
+* **Menu Link Color**, **Menu Link Hover Color** and **Menu Link Active Color**.
+* **Collapse Icon Color**: the menu (hamburger) icon on small screens.
 ⸻
-
 ### 📋 Main Menu Colors
 * Menu link text color.
 * Hover and active (selected) link colors.
 * Background colors for hover or active states.
-
 ⸻
-
 ### 🔽 Dropdown Menu Colors
-* Submenu background and text colors.
-* Hover and active item colors.
+* Submenu background and link colors.
+* Hover and active item colors and backgrounds.
 
+These colors are also used by the submenus of the primary navigation.
 ⸻
-
-### 🗄️ BLock Drawer
-
+### 📚 Course Colors
+The colors of the course index (the list of sections and activities next to the course content):
+* **Background Color**.
+* **Link Color**, **Link Background Color**, and their hover and active versions (**Link Hover Color**, **Link Hover Background**, **Link Active Color**, **Link Active Background**).
+* **Button Color**, **Button Background**, **Button Hover Color** and **Button Hover Background**: the button that opens and closes the course index.
 ⸻
-
+### 🗄️ Block Drawer
+The colors of the off-canvas block drawer (see [Off-Canvas Block Drawer](../header/off-canvas-menu.md)):
+* **Background Color**, **Heading Color** and **Text Color**.
+* **Link Color**, **Link Hover Color** and **Link Active Color**.
+* **Collapse Icon Color**: the buttons that open and close the drawer.
+⸻
 ### 📱 Mobile Menu Colors
-
-Moon supports 2 types of mobile menus:
-* Off-canvas menu (slides from the side).
-* Mobile menu (simple dropdown style).
-
-You can change:
-* Background colors
-* Text and link colors
-* Menu icon color (hamburger menu)
-* Active item colors
-
+The colors of the menu shown on small screens:
+* **Background Color** and **Text Color**.
+* **Link Color**, **Link Active Color** and **Active Background Color**.
+* **Collapse Icon Color** and **Collapse Active Icon Color**: the icons of the mobile menu, normal and active.
 ⸻
-
 ### 🖱 How to Change a Color
 1.	Click on the color box in any section.
 2.	Pick a new color using the color picker or enter a color code (like #ff6600).
 3.	Click Save to apply your changes.
-4.	Clear cache if you don’t see updates right away.
+4.	Purge the Moodle caches if you don’t see updates right away.
 
 ⸻
 
 ### 💡 Tips
 * Use your brand colors for a professional look.
 * Make sure text and background colors have good contrast for readability.
-* Try different combinations and use the Preview to see how it looks.
+* If color mode is enabled, set each color for both light and dark mode. See [Color Mode](../basic-settings/color-mode.md).
 

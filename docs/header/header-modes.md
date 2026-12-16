@@ -9,8 +9,9 @@ The Moon Header System supports three primary modes, each with its own layout op
 
 To select a header mode, follow these steps:
 1. Go to Site Administrator > Appearance > Themes > Theme Settings (Current theme) > Header > Header
-2. Select a **Header Mode** option.
-3. Save your changes.
+2. Make sure **Enable Header** is on (it is on by default).
+3. Select a **Header Mode** option: **Horizontal** (default), **Stacked** or **Sidebar**.
+4. Save your changes.
 
 ![moon-header.png](img/moon-header.png)
 
@@ -32,6 +33,11 @@ The stacked header provides more complex layouts with elements stacked in multip
 * **Divided** - Logo on left, menu below
 * **Divided** Logo Left - Logo on left in a fixed width column with menu and other elements in adjacent columns
 
+Some stacked layouts have an extra option:
+
+* **Odd number menu item position** (Separated): when the menu has an odd number of items, choose whether the extra item goes to the **left** (default) or **right** of the logo.
+* **Divided Logo Width** (Divided Logo Left): the width of the logo column, in px. Default `200`.
+
 ## Sidebar Header
 
 The sidebar header positions elements in a vertical column on the side of the page. It offers three placement options:
@@ -40,12 +46,16 @@ The sidebar header positions elements in a vertical column on the side of the pa
 * **Right** - Vertical header on the right side
 * **Topbar** - Combination of horizontal topbar with vertical sidebar
 
-## Header Blocks 
-Choose what you want to display in the header blocks from the given options in the dropdown that is:
+With **Topbar**, the **Sidebar Position** option places the vertical sidebar on the **left** (default) or **right**.
 
-* **Blank**: Leave a blank space
-* **Region**: Publish a module whose position you can choose in the next option Block Position
-* **Custom HTML**: You can also publish a custom HTML in the header block, simply writing your code in the next option Block 1 Custom HTML
+## Header Blocks 
+The header has up to three blocks: **Header Block 1** is always available, **Header Block 2** depends on the header mode, and **Header Block 3** is only available with the stacked **Divided Logo Left** and the sidebar **Topbar** layouts.
+
+Choose what you want to display in each header block:
+
+* **Blank**: Leave a blank space (default)
+* **Region**: Show the blocks of a Moodle block region, which you choose in the next option (Block Position)
+* **Custom**: Show your own HTML, which you write in the next option (Block Custom HTML)
 
 :::info[Note]
 Some Header Blocks will only work on desktops, not for tablets and mobile.
@@ -53,7 +63,6 @@ Some Header Blocks will only work on desktops, not for tablets and mobile.
 
 ### Header Breakpoint
 
-Choose a breakpoint so the header will collapse when the width is less than the selected breakpoint parameter. 
-The lg is set as default breakpoint to suit most of the cases.
+Choose a breakpoint so the header collapses into the mobile menu when the screen is narrower than it: Small, Medium, Large (default), X-Large, 2X-Large, or **Always** to always use the mobile menu. This option is not available with the Sidebar mode.
 
 

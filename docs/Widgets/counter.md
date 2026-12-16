@@ -31,6 +31,10 @@ You can add multiple counter items to display different statistics within the sa
 
 ## 2. Add Counter Item
 
+:::caution
+In Moon Framework 1.0.17 the Counter widget shows the **Number** exactly as you enter it. The **Duration**, **Prefix**, **Prefix Position**, **Use Number Format**, **Separator** and **Alignment** settings are saved but not yet used on the page, so there is no counting animation. To get numbers that count up, use the [Statistics band](./statistics-band.md) widget.
+:::
+
 Click **Add Item** to create a counter. Each item provides individual settings to control its numerical value, counting animation, prefix, and alignment.
 
 ### Number
@@ -85,6 +89,8 @@ For example:
 
 - Disabled: `1000`
 - Enabled: `1,000`
+
+When it is on, the **Separator** field sets the thousands separator (default `,`).
 
 This option is particularly useful when displaying large numbers.
 
