@@ -1,0 +1,9 @@
+{
+  "label": "Animation",
+  "position": 5,
+  "link": {
+    "type": "generated-index",
+    "slug": "/layout-builder/animation",
+    "description": "Every section, row, column and widget in the Layout Builder has an Animation tab. Use Animation (Basic) for entrance effects and Transform (Advanced) for scroll-driven animations."
+  }
+}

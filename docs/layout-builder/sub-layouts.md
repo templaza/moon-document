@@ -40,6 +40,10 @@ If you want to edit sub-layouts. Go back to Layout >> `Sub Layouts` >> Click to 
 
 Edit your sub-layout and save it again. Then go to Frontend to see the result.
 
+:::note
+A sub layout element placed in a layout has no **Edit Element** button: its content belongs to the sub layout, not to the layout that uses it. Always edit it in the `Sub Layouts` tab. Every layout that uses the sub layout shows your changes.
+:::
+
 
 
 ## Summary
