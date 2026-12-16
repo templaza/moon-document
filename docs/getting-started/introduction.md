@@ -12,26 +12,17 @@ Moon framework comes with the last mainstream web technologies and fully integra
 
 ## Key Features
 
-- Built for Moodle 4+, Moodle 5+
-- Build Fast Loading Websites
-- Structure 100% Responsive with Advanced per Devices User Controls
-- Bootstrap 5 Compatible, Sass Ready, Custom CSS & SCSS files if needed
-- Drag & Drop Layout Builder with Total Design Flexibility
-- Flexible Header Options
-- Font Awesome 6 (External or Local Load)
-- Social Icons, Phone & Share
-- Sections & Elements Animations plus Extensive Background Controls
-- Advanced Typography Controls for External (Google...)
-- Unlimited Integration of Custom Code & files (Javascript, CSS, Tracking Code...)
-- Custom Profiles & Themes with Import/Export Settings
-- Lazy Loading & JS & CSS Code Optimization
-- Ajax Admin & Light & Dark Colors Themes with Visitors Switch
-- Enhanced User Experience. Build the Design in Your Head, Easily.
-- Refactored Codebase, Better Every Versions
-- Available in multiple languages
-- Powerful Widget System
-- And More ...
-- Only Enable What You Need & Ask Us for New Features!
+- Built for Moodle 4.3 and later, including Moodle 5.x
+- Drag & Drop [Layout Builder](/layout-builder/) with sections, rows, columns, sub layouts and responsive settings per device
+- 50+ widgets and Moodle page elements, from headings and sliders to course, blog and event listings
+- Flexible header: horizontal, stacked and sidebar modes, logo options, sticky header and block drawer
+- Entrance animations, scroll-driven Transform animations (GSAP), parallax and extensive background controls
+- Light and dark color modes with a visitor switch, and colors for every part of the site
+- Typography controls with system fonts, Google Fonts and font files shipped with your theme
+- Bootstrap 5 compatible, SCSS ready, Custom CSS per element and Bootstrap SASS variable overrides
+- Font Awesome 6 icons, social profiles and contact information
+- Preset profiles and layouts with import and export (JSON)
+- [Moon Kit](/category/moon-kit-theme-developers) for theme developers, and your own [widgets](/category/developer-guide)
 
 ## Why Choose Moon?
 

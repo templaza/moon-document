@@ -4,17 +4,17 @@ sidebar_position: 1
 
 # Button
 
-The **Button Widget** in Moon Framework allows you to create stylish, customizable buttons that link to internal or external pages. You can also configure icons, styles, sizes, and even dynamic content for enhanced flexibility.
+The **Button Widget** in Moon Framework allows you to create stylish, customizable buttons that link to internal or external pages. You can also configure icons, styles and sizes, per button or for the whole group.
 
 ## 1. Add the widget to a layout
 
-To add a Heading Widget to your layout:
+To add a Button Widget to your layout:
 
 1. Open the **Moon Layout Builder**.
 2. Open an existing layout or create a new one.
-3. Select the **Section**, **Row**, and **Column** where you want to place the text.
+3. Select the **Section**, **Row**, and **Column** where you want to place the button widget.
 4. Click **Add Element**.
-5. Select **Text**.
+5. Select **Button** (in the **Utility** widgets).
 6. Open the Button Widget settings.
 7. Configure the content and design options.
 8. Click **Save changes**.
@@ -35,27 +35,33 @@ Click on the Add Item button to add a new button
 - You can use any internal or external link (e.g., `https://moonframe.work/`).
 
 ### Link Target
-- Choose how the link opens:
-    - `Default`: Follows the normal behavior.
-    - `_blank`: Opens in a new window/tab.
-    - `_parent`: Opens in the parent frame.
-    - `_top`: Opens in the full window.
+- Shown when a link is set. Choose how the link opens:
+    - **Default**: Follows the normal behavior.
+    - **New Window**: Opens in a new window/tab.
+    - **Parent Frame**: Opens in the parent frame.
+    - **Full body of the window**: Opens in the full window.
 
 ### Icon
 - Add an icon next to the button label.
-- You can choose from the icon library.
+- You can choose from the Font Awesome icon library.
+
+### Icon Position
+- Shown when an icon is set. **first** places the icon before the label, **last** after it.
 
 ### Style
-- Choose from default Bootstrap button styles:
-    - Primary, Secondary, Success, Danger, Warning, Info, Light, Dark, Link, Text, Custom.
+- Choose from the Bootstrap button styles: Primary (default), Secondary, Success, Danger, Warning, Info, Light, Dark, Link, Text, or **Custom**.
+- With **Custom**, switch between **Color** and **Color Hover** to set the **Color**, **Color Hover**, **Background Color** and **Background Hover Color** of this button.
 
 ### Outline Button
 
-- **Outline**: Toggle an outline style.
+- Toggle an outline style.
 
-### Font style
+### Button Size
+- The size of this button: Default, Large, Small or Custom. With **Custom**, set its **Padding**.
 
-- Configure font style of the button text.
+### Font Style
+
+- Configure the font style of the button text.
 
 ## 3. Widget Styles
 
@@ -66,12 +72,8 @@ Click on the Add Item button to add a new button
 - Toggle to group multiple buttons together for aligned display.
 
 ### Button Size
-- Default
-- Large (`btn-lg`)
-- Small (`btn-sm`)
-- Custom
-    - Font family, font size, and line height can be adjusted.
-    - When size is set to Custom, you can manually adjust padding.
+- The size of all buttons: Default, Large (`btn-lg`), Small (`btn-sm`) or Custom.
+- With **Custom**, you can set the **Font Style** and the **Padding** of the buttons.
 
 ### Border Radius
 - Choose from:
@@ -81,6 +83,6 @@ Click on the Add Item button to add a new button
 
 ### Gutter
 
-- Adjust spacing between buttons in group layout.
+- Adjust the spacing between buttons: Small, Medium, Large (default), X-Large or 2X-Large. Only shown when **Button Group** is off, because grouped buttons touch each other.
 
  

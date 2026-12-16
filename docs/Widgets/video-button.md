@@ -167,6 +167,8 @@ The **Background Color** controls the background behind the video/play button. A
 
 This is particularly useful when the Video Button is placed over different backgrounds in light and dark mode. Choose a background that provides sufficient contrast with the play icon and surrounding content.
 
+Switch to **Color Hover** to set the **Background Hover Color**, used when the visitor hovers the button.
+
 ### Use Border
 
 The **Use Border** toggle allows you to add a border around the video button.
@@ -179,6 +181,8 @@ The **Use Border** toggle allows you to add a border around the video button.
    * The button is placed over an image.
    * You want a more outlined design.
    * The button's background has low contrast with the surrounding section.
+
+When **Use Border** is on, set the **Border Width** (default `1`) and the **Border Color**.
 
 ## 4. Animation Settings
 

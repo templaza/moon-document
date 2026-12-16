@@ -18,7 +18,7 @@ Site Administration > Appearance > Themes > Moon theme settings > Social Profile
 1. Enable Social Profiles
 
 - Type: Toggle
-- Default: Disabled
+- Default: Enabled
 - Description: Enables or disables the rendering of social profile icons globally.
 
 ## Display Configuration
@@ -60,17 +60,17 @@ Site Administration > Appearance > Themes > Moon theme settings > Social Profile
 
 - Type: Dropdown
 - Default: Inherit
-- Description: Inherits styling from the active theme or applies a predefined style.
+- Options: **Inherit** (uses the colors below, or the theme colors) or **Brand Color** (each icon uses the color of its brand, for example Facebook blue).
 
 7. Color
 
 - Type: Color Picker
-- Description: Default icon color.
+- Description: Default icon color. Only shown when Style is Inherit.
 
 8. Color Hover
 
 - Type: Color Picker
-- Description: Icon color on hover interaction.
+- Description: Icon color on hover interaction. Only shown when Style is Inherit.
 
 # Social Profile Management
 

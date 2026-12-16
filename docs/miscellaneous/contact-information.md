@@ -13,14 +13,14 @@ These fields can also be customized as per your choice like at which position wi
 You can modify this contact information field using the following options:
 
 1. **Contact Details**:
-   Enable/Disable whether you want to show the contact information on your site or not.
+   Enable/Disable whether you want to show the contact information on your site or not. It is enabled by default.
 
 2. **Select Region**:
    Select a suitable region (position) where you want to display this feature. 
    Then you should add the selected region to the layout.
 
-3. **Featured Load Region**:
-   In case there are other modules published at the same position, then choose where you want to load the details Before Module or After Module.
+3. **Feature Load Region**:
+   In case there is other content in the same region, choose whether the details load **Before Region** or **After Region** (default).
 
 4. **Phone Number**:
    Write the contact number of either your company or the concerned person to be contacted for any support. You can leave it blank if not required.
@@ -38,7 +38,7 @@ You can modify this contact information field using the following options:
    Add the office address on your website. You can leave it blank if not required.
 
 9. **Display**:
-   Here you can choose if you want to display the contact information only as Text or include Icons.
+   Choose **Icons** (default) to show an icon before each contact item, or **Text** to show a text label instead.
 
 10. **Icon Color**:
     Here you can choose the color of the contact information icons. If you enable the color mode, you'll be able to adjust the icon color of both light and dark modes.

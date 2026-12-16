@@ -18,7 +18,7 @@ To add a Text Widget to your layout:
 2. Open an existing layout or create a new one.
 3. Select the **Section**, **Row**, and **Column** where you want to place the text.
 4. Click **Add Element**.
-5. Select **Text**.
+5. Select **Text** (in the **Typography** widgets).
 6. Open the Text Widget settings.
 7. Configure the content and design options.
 8. Click **Save changes**.

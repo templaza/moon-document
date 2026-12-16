@@ -4,7 +4,7 @@ sidebar_position: 3
 
 # Overview
 
-The Google Map module allows administrators to integrate Google Maps into the website by providing a valid Google Maps API key. This configuration is required for all map-based components to function correctly.
+The Google Map module allows administrators to integrate Google Maps into the website by providing a valid Google Maps API key. The key is used by the **Map** widget of the Layout Builder; without it the map cannot load.
 
 > Access Path
 Site Administration → Appearance → Themes > Moon theme settings > APIs
@@ -14,7 +14,7 @@ Site Administration → Appearance → Themes > Moon theme settings > APIs
 # Google Map API Key
 
 - Type: Text Input
-- Required: Yes
+- Required: only if you use the Map widget
 - Description: Enter a valid Google Maps API key generated from Google Cloud Console.
 
 # API Key Requirements
@@ -22,8 +22,9 @@ Site Administration → Appearance → Themes > Moon theme settings > APIs
 The API key must have the following services enabled:
 
 - Maps JavaScript API
-- Geocoding API (if address lookup is used)
-- Places API (if autocomplete or place search is enabled)
+- Places API (the Map widget loads the `places` library)
+
+Map locations are entered as latitude and longitude, so the Geocoding API is not needed.
 
 > ⚠️ If these APIs are not enabled, the map may fail to load or display errors.
 
@@ -40,7 +41,6 @@ The API key must have the following services enabled:
 
 # Save & Deployment
 
-- Save Actions
-- Click Save to apply the API key
-- Use Preview to test map rendering
-- Click Clear Cache if the map does not update immediately
+- Click **Save** to apply the API key.
+- Open a page that contains a Map widget to check that the map renders.
+- If the map does not update, purge caches in **Site administration → Development → Purge caches**.

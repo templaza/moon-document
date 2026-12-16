@@ -14,9 +14,9 @@ To add a Heading Widget to your layout:
 
 1. Open the **Moon Layout Builder**.
 2. Open an existing layout or create a new one.
-3. Select the **Section**, **Row**, and **Column** where you want to place the text.
+3. Select the **Section**, **Row**, and **Column** where you want to place the heading widget.
 4. Click **Add Element**.
-5. Select **Text**.
+5. Select **Heading** (in the **Typography** widgets).
 6. Open the Heading Widget settings.
 7. Configure the content and design options.
 8. Click **Save changes**.
@@ -35,17 +35,17 @@ Enter the text you want to display as the heading.
 
 Enable this option to make the heading clickable and link it to a specified URL. When enabled, additional link settings become available.
 
-> **Enable or disable the link.**
+When it is on, enter the address in **Link URL**.
 
 ### Add Icon
 
-Enable this option to add an icon to the heading. This can be useful for adding a visual element before or after the heading text.
+Enable this option to add an icon to the heading. Then choose the **Icon** (default `fa-solid fa-heading`) and its **Icon Color**.
 
 >Tip: Choose an icon that supports the meaning of the heading rather than using decorative icons excessively.
 
 ### HTML Element
 
-Select the HTML element used to render the heading. Available heading levels include **H1, H2, H3, H4, H5, and H6**.
+Select the HTML element used to render the heading. Available options are **h1** to **h6** and **div**. The default is **h2**.
 
 Choosing the appropriate heading level helps maintain a clear content hierarchy and improves accessibility and SEO.
 
@@ -68,7 +68,7 @@ Use the unit selector to choose the desired measurement unit, and use the **Glob
 
 ### Clone Title
 
-Enable this option to create a cloned version of the heading title.
+Enable this option to create a cloned version of the heading title. Enter the text of the clone in **Title Clone Custom**; the clone shows only this text, so leave Clone Title off if you do not fill it in.
 
 The cloned title can be styled independently, allowing you to create additional visual effects or decorative heading treatments.
 
@@ -107,8 +107,8 @@ The font style settings can inherit the site's global typography settings or use
 
 ### Meta Layout & Position
 
-- **Enable Meta Line**: Toggle ON to add a horizontal divider line alongside or beneath the meta text.   
-- **Meta Position**: Choose where the meta text appears relative to the main heading title: Before title, after title,   
+- **Enable Meta Line**: Toggle ON to add a horizontal line next to the meta text. Then set the line **Width**, **Height** and **Color**.
+- **Meta Position**: Choose where the meta text appears relative to the main heading title: **Before Title** (default) or **After Title**.
 
 
 

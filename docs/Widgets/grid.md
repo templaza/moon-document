@@ -25,9 +25,9 @@ To add a Grid Widget to your layout:
 
 1. Open the **Moon Layout Builder**.
 2. Open an existing layout or create a new one.
-3. Select the **Section**, **Row**, and **Column** where you want to place the text.
+3. Select the **Section**, **Row**, and **Column** where you want to place the grid widget.
 4. Click **Add Element**.
-5. Select **Text**.
+5. Select **Grid** (in the **Utility** widgets).
 6. Open the Heading Widget settings.
 7. Configure the content and design options.
 8. Click **Save changes**.
