@@ -1,0 +1,8 @@
+{
+  "label": "Developer Guide",
+  "position": 13,
+  "link": {
+    "type": "generated-index",
+    "description": "Build your own Layout Builder widgets for Moon Framework: the files a widget needs, how its settings form is declared, and how to read the values when you render it."
+  }
+}

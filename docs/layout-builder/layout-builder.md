@@ -52,15 +52,17 @@ root
     * Background (color/image/video)
     * Padding & margin
     * Custom classes and IDs
-* **Elements**: Elements are the actual content blocks within columns, such as text, images, modules, etc.
+* **Elements**: Elements are the actual content blocks within columns, such as the Moodle main content, blocks, menus and widgets (text, image, grid, etc.).
   * Parent: col
   * Children: none (elements are leaf nodes)
   * Configurable Properties:
-    * Type (component, module position, text, image, etc.)
-    * Content (text, image source, module selection)
-    * Alignment (left, center, right)
+    * Type (system element such as Main Content or Blocks, a widget, or a sub layout)
+    * Content (text, images, items, courses…)
+    * Alignment, max width and element tag
     * Padding & margin
     * Custom classes and IDs
+    * Animation and visibility per device
+    * Custom CSS (see [Custom CSS for Elements](#custom-css-for-elements))
 
 ## Working with Layout Builder
 
@@ -86,6 +88,75 @@ root
    1.	Click inside a column
    2.	Choose from: Component, Module Position, or Widget
    3.	Configure the element’s name or settings
+
+## Element Settings
+
+Click the pencil icon (**Edit Section**, **Edit Row**, **Edit Column** or **Edit Element**) to open the settings of an item. Sections, rows, columns and widgets share the same tabs:
+
+| Tab | What you set there |
+| --- | --- |
+| **General** | The title shown in the Layout Builder, **Custom Class** and **Custom ID**. Widgets add their own content and style options to this tab. |
+| **Design** | **Element Tag**, **Overflow**, **Max Width**, **Block Alignment**, **Text Alignment**, background (color, image, video or gradient, with an optional overlay and [parallax](./parallax-background.md)), border, **Custom Colors** (text, link and link hover color), **Sticky Effect**, **Margin**, **Padding** and **Custom CSS**. |
+| **Animation** | [Animation (Basic)](./animation/animation-basic.md) entrance effects and [Transform (Advanced)](./animation/transform.md) scroll-driven animations. |
+| **Visibility** | Hide the item on extra-small, small, medium, large, extra-large or extra-extra-large devices. |
+
+### Sticky Effect
+
+**Sticky Effect** keeps an item fixed at the **Top** or the **Bottom** of the window while the visitor scrolls past its parent.
+
+* **Sticky Effect**: **Inherit** (off), **Top** or **Bottom**.
+* **Sticky Effect Offset**: the distance from the edge of the window, per device, in `px`, `vh`, `rem`, `em` or `%`.
+* **Sticky Effect Offset Breakpoint**: the device width from which the sticky effect applies. Below it, the item scrolls normally.
+
+## Custom CSS for Elements
+
+Every section, row, column and widget has a **Custom CSS** option that lets you style that single item with your own SCSS or CSS, without editing theme files or adding global styles.
+
+### Adding Custom CSS to an Element
+
+1. Open the **Layout** tab of your Moon theme settings.
+2. Click the pencil icon of the section, row, column or widget you want to style.
+3. Switch to the **Design** tab and find the **Custom CSS** group.
+4. Enter your code in the **Custom CSS** field. Do not include `<style>` tags.
+5. Click **Save changes**, then **Save** the layout.
+
+<!-- TODO: screenshot of the Custom CSS field in the Design tab -->
+
+### How It Works
+
+* **SCSS and CSS are both accepted.** The field is a code editor, and you can use plain CSS or SCSS features such as nested selectors.
+* **Your code is compiled on the page.** Moon compiles the SCSS with the built-in SCSS compiler and adds the resulting CSS to the page that shows the item.
+* **Your code is scoped automatically.** Moon wraps everything you enter in the item’s own ID, so the styles only affect that item and its children. You do not need to write the ID yourself.
+
+### Example
+
+Enter the following in the **Custom CSS** field:
+
+```scss
+color: red;
+.title {
+  font-size: 20px;
+}
+```
+
+Moon scopes this code to the item and outputs CSS similar to the following (`#element-id` stands for the ID that Moon generates for the item):
+
+```css
+#element-id {
+  color: red;
+}
+#element-id .title {
+  font-size: 20px;
+}
+```
+
+Declarations written directly, such as `color: red;`, apply to the item itself. Nested selectors, such as `.title`, apply only to matching items inside it.
+
+:::note
+
+Because the code is compiled as SCSS, make sure what you enter is valid SCSS or CSS. Moon does not check the code when you save it, and invalid SCSS can cause an error on the pages that show the item.
+
+:::
 
 ## Responsive Configuration
 
@@ -164,4 +235,25 @@ From the layout list, you can hover on a layout to reveal icons. Click the 🔗 
 * Show you the frontend URL of that layout.
 * Copy that URL 
 
-Then go to Site Administration > Appearance > Theme Advanced Settings > Custom Menu. There you can add the page url to create menu items according to the menu format. 
+Then go to Site Administration > Appearance > Theme Advanced Settings > Custom Menu. There you can add the page url to create menu items according to the menu format.
+
+## Best Practices
+
+* Plan the sections of a page (header, hero, content, footer) before you start adding rows and widgets.
+* Use [Sub Layouts](./sub-layouts.md) for parts that repeat on many layouts, such as the footer, so you only edit them once.
+* Keep the **Main Content** element in every layout that Moodle pages use, otherwise the page content (courses, activities, forms) is not shown.
+* Use the **Visibility** tab instead of separate layouts when an item should only appear on some devices.
+* Prefer the element’s **Custom CSS** for small, local style changes, and the theme’s SCSS for styles that apply to the whole site.
+* Export your layouts as JSON before big changes, so you can import them back if needed.
+
+## FAQs
+
+**My changes do not appear on the site.**
+Make sure you clicked **Save** in the Layout Builder, then purge the Moodle caches (**Site administration → Development → Purge caches**) and reload the page.
+
+**An item is missing on mobile.**
+Check the **Visibility** tab of the item and of its parent section, row and column.
+
+**Can I use the same footer in several layouts?**
+Yes. Build it once as a [Sub Layout](./sub-layouts.md) and insert it into each layout.
+
