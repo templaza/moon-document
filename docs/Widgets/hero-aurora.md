@@ -12,6 +12,8 @@ Put it in a section with **Layout Type: Without container** and the custom class
 
 ## Content
 
+![Hero – Aurora settings: General tab](img/fx-hero-aurora-settings.png)
+
 | Option | Description |
 |---|---|
 | **Background** | **Night aurora** (dark, default), **Brand gradient** or **Light** |
