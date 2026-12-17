@@ -88,3 +88,7 @@ Components have their own variables, which default to the tokens above. Set them
 | Events, blog entry | `$moon-event-ink`, `$moon-event-muted`, `$moon-event-line` |
 | Contact widgets | `$moon-contact-ink`, `$moon-contact-muted`, `$moon-contact-line` |
 | Statistics, team, pricing | `$moon-block-ink`, `-navy`, `-muted`, `-line`, `-soft`; `$moon-member-shadow-ink`; `$moon-plan-popular-border`; `$moon-team-gradient-mid`, `-end`; `$moon-dark-team-gradient-start`, `-mid`, `-end`; `$moon-deco-lilac`, `-yellow`, `-mint` |
+
+## Moon FX tokens
+
+The gradient colours of the Moon FX widgets (`$moon-fx-1`, `$moon-fx-2`, `$moon-fx-3`, `$moon-fx-night`, `$moon-fx-radius`) are listed on the [Moon FX Effects](fx-effects#colours) page.
