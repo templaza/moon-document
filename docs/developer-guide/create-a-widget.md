@@ -171,5 +171,5 @@ $string['badge_text'] = 'Badge text';
 ## Tips
 
 - Start from an existing widget of a similar kind in `local/moon/elements/` and adapt it.
-- Do not use the class `moon-<name>` for the root of your HTML: the Layout Builder already uses it on the wrapper of every widget (see [Shared Styles](../moon-kit/shared-styles.md)).
+- Do not use the class `moon-<name>` (with `_` written as `-`, e.g. `moon-section-heading` for `section_heading`) for the root of your HTML: the Layout Builder already uses it on the wrapper of every widget (see [Shared Styles](../moon-kit/shared-styles.md)).
 - Put the CSS of your widget in your theme's SCSS, and use `$this->style` only for values that come from the settings.
