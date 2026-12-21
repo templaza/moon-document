@@ -11,7 +11,7 @@ sidebar_position: 2
 ## PHP Specifications:
 - max_execution_time = 300
 - max_input_time = 300
-- max_input_vars = 2000
+- max_input_vars = 5000 (the theme settings and the Layout Builder send many fields at once)
 - memory_limit = 512M
 - post_max_size = 10M
 - upload_max_filesize = 10M
