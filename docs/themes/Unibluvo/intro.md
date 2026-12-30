@@ -24,11 +24,7 @@ This documentation describes **Unibluvo 1.1.0** with **Moon Framework 2.0.6**.
 
 ## Requirements
 
-| | |
-|---|---|
-| Moodle | 5.1 to 5.3 |
-| PHP | 8.2 or higher (8.3 or higher for Moodle 5.2 and 5.3) |
-| Database | Any database that your Moodle supports |
+Moodle 5.1 to 5.3 and a server that meets the needs of your Moodle version. You need your own Moodle site: see [Installation and demo content](installation.md) for the table of requirements and for what to do if you do not have Moodle yet.
 
 The photos in the pictures of this documentation belong to the demo site. The package has placeholder pictures instead.
 

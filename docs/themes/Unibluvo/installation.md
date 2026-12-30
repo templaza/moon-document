@@ -6,6 +6,28 @@ sidebar_position: 2
 
 Back up your site (database and `moodledata`) before you install or update plugins.
 
+## Requirements
+
+Moodle 5.1 to 5.3 on a server that meets this table. Moon Framework is included in the package.
+
+| Moodle | PHP | MariaDB | MySQL | PostgreSQL |
+|---|---|---|---|---|
+| 5.1 | 8.2 or higher | 10.11 or higher | 8.4 or higher | 15 or higher |
+| 5.2 | 8.3 or higher | 10.11 or higher | 8.4 or higher | 16 or higher |
+| 5.3 | 8.3 or higher | 11.4 or higher | 8.4 or higher | 17 or higher |
+
+PHP also needs the setting `max_input_vars` at 5000 or more.
+
+## You do not have Moodle yet?
+
+Unibluvo is a theme for Moodle, so you need a working Moodle site first. Moodle itself is free. Your web hosting must meet the requirements above. Choose one of these ways:
+
+- **Installer of your hosting.** Many hosting control panels have an installer such as Softaculous or Installatron that sets up Moodle in a few clicks. Check that the version it offers is 5.1 to 5.3.
+- **Ask your hosting provider** to install Moodle 5.1 to 5.3 for you.
+- **Install it yourself** with the official guide: [https://docs.moodle.org/en/Installing_Moodle](https://docs.moodle.org/en/Installing_Moodle). Download Moodle from [https://download.moodle.org](https://download.moodle.org).
+
+When you can log in to your new site as an administrator, continue with the installation below.
+
 ## Files in the package
 
 ```
