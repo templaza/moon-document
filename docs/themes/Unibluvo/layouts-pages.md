@@ -46,4 +46,8 @@ The Events page lists the upcoming **site** events of the Moodle calendar. The f
 
 ## Map and video
 
-Google Maps and YouTube are loaded only after a visitor clicks them.
+Google Maps and YouTube are loaded only after a visitor clicks them. The film on the About page is a public YouTube video that belongs to its owner. Put the address of your own video there before you go live.
+
+## Group photo on the About page
+
+The picture beside the teachers' story stands in a narrow, tall frame. It suits a photo of one or two people: of a wide group photo only the middle is shown.
