@@ -25,3 +25,7 @@ Uniskeo uses the font Plus Jakarta Sans, loaded from Google Fonts. Without a con
 **Preset Profiles** saves your settings, exports them to a file and imports them again. Save a preset before a big update.
 
 ![Preset profiles](img/uniskeo-presets.jpg)
+
+## Drawings and the main colour
+
+The drawings in the package are image files, so they do not change when you change the main colour. Replace them with your own photos.
