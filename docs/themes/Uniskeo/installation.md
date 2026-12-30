@@ -24,8 +24,10 @@ The file you download from ThemeForest is not a plugin. Unzip it first.
 
 1. Log in as an administrator.
 2. Go to **Site administration › Plugins › Install plugins**.
-3. Upload `local_moon.zip`, install it and upgrade the Moodle database.
-4. Do the same with `theme_uniskeo.zip`.
+3. Choose `local_moon.zip` in **ZIP package** and click **Install plugin from the ZIP file**.
+4. Click **Continue** below the validation, then **Continue** again at the end of the page with the server checks, then **Upgrade Moodle database now** and **Continue**.
+5. Do the same with `theme_uniskeo.zip`.
+6. Moodle may show a page **New settings**, also with settings of Moodle that you do not use: keep the values and click **Save changes**.
 
 ![Plugin installer](img/uniskeo-install-plugin.jpg)
 
@@ -33,7 +35,7 @@ If the upload fails, raise `upload_max_filesize` and `post_max_size` in `php.ini
 
 ## Choose the theme
 
-* **New site without courses:** Uniskeo becomes the site theme and imports its demo content on the first page you open.
+* **New site without courses:** Uniskeo becomes the site theme and imports its demo content on the first page you open. As administrator, Moodle may take you to the **Dashboard**, which is still empty: click **Home** in the menu to see the demo home page.
 * **Site with courses:** Uniskeo adds no content. Go to **Site administration › Appearance › Themes** and choose Uniskeo.
 
 ## Demo content
