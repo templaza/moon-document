@@ -1,0 +1,37 @@
+---
+sidebar_position: 1
+---
+
+# Unicora - Introduction
+
+Unicora is a Moodle theme for online course sites, academies, universities and training teams. It is a child theme of Moodle's **Boost** and is built on **Moon Framework** (`local_moon`), so pages are edited with a drag and drop layout builder. No other plugin is needed.
+
+This documentation describes **Unicora 1.6.1** with **Moon Framework 2.0.6**.
+
+![Home page of Unicora](img/unicora-home.jpg)
+
+## Features
+
+* **Courses page** with search, sorting and filters
+* **Course page open to visitors**, with price, content, teacher, questions and ways to enrol
+* **Learning page** with progress and a button to the next lesson
+* **Ready-made pages**: Home, About us, Contact, Events, Event details, Blog, Blog entry and Log in
+* **Light and dark mode** with a switch in the header
+* **Right-to-left languages**
+* **Layout builder**, colours, typography, header and presets of Moon Framework
+
+![Dark mode](img/unicora-dark-mode.jpg)
+
+## Requirements
+
+| | |
+|---|---|
+| Moodle | 5.0 to 5.3 |
+| PHP | 8.2 or higher (8.3 or higher for Moodle 5.2 and 5.3) |
+| Database | Any database that your Moodle supports |
+
+The photos in the pictures of this documentation belong to the demo site. The package has placeholder pictures instead.
+
+## Support
+
+Use the **Support** tab of the Unicora item page on ThemeForest.
