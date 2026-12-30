@@ -10,10 +10,6 @@ sidebar_position: 7
 
 Your layouts and settings are kept. Changes you made in files of the theme are replaced.
 
-## What is new
-
-See `Changelog.txt` in the package.
-
 ## Problems
 
 | Problem | Fix |
