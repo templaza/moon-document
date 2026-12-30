@@ -24,8 +24,10 @@ The file you download from ThemeForest is not a plugin. Unzip it first.
 
 1. Log in as an administrator.
 2. Go to **Site administration › Plugins › Install plugins**.
-3. Upload `local_moon.zip`, install it and upgrade the Moodle database.
-4. Do the same with `theme_unibluvo.zip`.
+3. Upload `local_moon.zip` and click **Install plugin from the ZIP file**.
+4. On the **Validation** page click **Continue**. On the **Server checks** page scroll down and click **Continue** again.
+5. Click **Upgrade Moodle database now**. If a **New settings** page follows, click **Save changes**.
+6. Do steps 2 to 5 with `theme_unibluvo.zip`. On a new site the **New settings** page can also list External database, LDAP and Shibboleth, because the demo content adds profile fields. You do not need to change them: click **Save changes**.
 
 ![Plugin installer](img/unibluvo-install-plugin.jpg)
 
@@ -33,7 +35,7 @@ If the upload fails, raise `upload_max_filesize` and `post_max_size` in `php.ini
 
 ## Choose the theme
 
-* **New site without courses:** Unibluvo becomes the site theme and imports its demo content on the first page you open.
+* **New site without courses:** Unibluvo becomes the site theme and imports its demo content on the first page you open. While you are logged in as an administrator, the site address can open your empty Dashboard: click **Home** in the menu to see the home page.
 * **Site with courses:** Unibluvo adds no content. Go to **Site administration › Appearance › Themes** and choose Unibluvo.
 
 ## Demo content
